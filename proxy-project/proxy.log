@@ -1,0 +1,4 @@
+[2026-01-07 17:39:12] [127.0.0.1] GET example.com - ALLOWED
+[2026-01-07 17:39:19] [127.0.0.1] GET tiktok.com - BLOCKED
+[2026-01-07 17:46:02] [127.0.0.1] GET example.com - ALLOWED
+[2026-01-07 17:46:04] [127.0.0.1] GET tiktok.com - BLOCKED
